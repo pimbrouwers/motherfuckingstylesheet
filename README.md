@@ -2,6 +2,8 @@
 
 [motherfuckingstylesheet.com](https://www.motherfuckingstylesheet.com)
 
+> ... it'll punch you right in the face, and I like that.
+
 ## What is this?
 
 This is a **motherfucking website** with a **motherfucking stylesheet**. And it's **fucking perfect**.
